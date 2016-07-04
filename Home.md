@@ -1,10 +1,10 @@
-# Golazo
-Welcome to the Golazo wiki!!!!!
-Golazo is the one-stop API for everything football.
+Golazo: the Soccer Player API
+===
 
-Table of Contents
-  - [Golazo](#golazo)
-  - [Introduction](#introduction)
-  - [Design](#design)
-  - [Tools](#tools)
-  - [Hosting](#hosting)
+Scrubs Tech Members
+- Jason Dimitriou
+- Abraham Adberstein
+- Jamal Hoosier
+- Clark Clayton
+- Kaleb Alanis
+- Hassan Sheikh
