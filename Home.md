@@ -12,13 +12,13 @@ Scrubs Tech Members
   - Model Design
   - Databases
 - Kaleb Alanis
+  - Front-End
   - Documentation
   - DevOPs 
 - Hassan Sheikh
   - Unit Test Design
 - Jason Dimitriou
   - Back-End
-- Jamal Hoosier
 
 Phases
 ---
