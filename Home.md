@@ -24,7 +24,7 @@ Phases
 ---
 - [x] Phase 1
 - [X] Phase 2
-- [ ] Phase 3
+- [X] Phase 3
 
 FAQ
 ===
