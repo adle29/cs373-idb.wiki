@@ -48,11 +48,11 @@ Stories
 |---------------------------------------------------------------------------------------------------------------	|----------	|---------------------	|-----------------	|-----------------	|---	|
 | Story Title                                                                                                   	| Estimate 	| Vote Started        	| Voting Duration 	| Avg Voting Time 	|   	|
 | Populate to db on Digital Ocean using our scraper. The api we use throttles us to 15 requests per 45 seconds. 	| 20       	| 20/07/2016 01:30:02 	| 00:00:22        	| 00:00:21        	|   	|
-| Change the many to many relationship between teams and games. We need there to be two 1-many relationships.   	| Â˝       	| 20/07/2016 01:24:03 	| 00:00:10        	| 00:00:07        	|   	|
+| Change the many to many relationship between teams and games. We need there to be two 1-many relationships.   	| 1/2       	| 20/07/2016 01:24:03 	| 00:00:10        	| 00:00:07        	|   	|
 | Created a set of static HTML pages to navigate through web app                                                	| 3        	| 20/07/2016 01:23:50 	| 00:00:10        	| 00:00:09        	|   	|
 | Created a splash page with Carousel                                                                           	| 1        	| 20/07/2016 01:23:41 	| 00:00:06        	| 00:00:03        	|   	|
 | Created and wrote a report for idb                                                                            	| 8        	| 20/07/2016 01:23:12 	| 00:00:26        	| 00:00:22        	|   	|
-| Created a table diagram using yUML to show relationships and attributes                                       	| Â˝       	| 20/07/2016 01:22:24 	| 00:00:43        	| 00:00:40        	|   	|
+| Created a table diagram using yUML to show relationships and attributes                                       	| 1/2       	| 20/07/2016 01:22:24 	| 00:00:43        	| 00:00:40        	|   	|
 | Created a set of models using SQLAlchemy                                                                      	| 5        	| 20/07/2016 01:21:24 	| 00:00:47        	| 00:00:42        	|   	|
 | Adding Flask route to serve database tests data. Permissions are making this harder than it has to be.        	| 8        	| 20/07/2016 00:16:11 	| 00:00:04        	| 00:00:02        	|   	|
 | Created Unit Tests for testing API request data.                                                              	| 1        	| 19/07/2016 21:36:40 	| 00:15:13        	| 00:00:58        	|   	|
